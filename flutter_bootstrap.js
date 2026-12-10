@@ -46,6 +46,6 @@ _flutter.loader.load({
     fontFallbackBaseUrl: "font-fallback/"
   },
   serviceWorkerSettings: {
-    serviceWorkerVersion: "1073038556"
+    serviceWorkerVersion: "3614838678"
   }
 });
